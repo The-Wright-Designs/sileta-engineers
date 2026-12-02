@@ -39,3 +39,10 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+
+# claude code
+*.local.md
+.claude
+CLAUDE.md
+
+HANDOVER-DOC.md
