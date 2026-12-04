@@ -1,22 +1,26 @@
 import classNames from "classnames";
+import { ButtonProps } from "@/_types/button-types";
 
 export const buttonStyles = (
   cssClasses?: string,
   disabled?: boolean,
   pending?: boolean,
-  redButton?: boolean,
-) =>
-  classNames(
-    "border-2 flex text-subheading text-center px-10 py-3 justify-center ease-in-out duration-300 rounded-md",
+  variant: ButtonProps["variant"] = "white",
+) => {
+  const enabled = !(disabled || pending);
+
+  return classNames(
+    "flex items-center justify-center gap-3 px-5 py-3.5 rounded-[2px] text-[16px] font-bold ease-in-out duration-300 delay-75",
     cssClasses,
     {
-      "opacity-50 cursor-not-allowed": pending || disabled,
-      "desktop:hover:cursor-pointer": !(disabled || pending),
-      "bg-red text-white border-red": redButton,
-      "desktop:hover:bg-white desktop:hover:text-red":
-        redButton && !(disabled || pending),
-      "bg-white text-black border-red": !redButton,
-      "desktop:hover:bg-red desktop:hover:text-white":
-        !redButton && !(disabled || pending),
+      "bg-white text-navy/85": variant === "white",
+      "bg-teal text-white": variant === "teal",
+      "bg-navy text-white": variant === "navy",
+      "opacity-50 cursor-not-allowed": !enabled,
+      "group desktop:hover:cursor-pointer": enabled,
+      "desktop:hover:bg-white/90": enabled && variant === "white",
+      "desktop:hover:bg-teal/90": enabled && variant === "teal",
+      "desktop:hover:bg-navy/90": enabled && variant === "navy",
     },
   );
+};

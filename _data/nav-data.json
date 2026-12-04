@@ -4,12 +4,24 @@
     "url": "/"
   },
   {
-    "title": "About",
-    "url": "/#about"
+    "title": "Our Approach",
+    "url": "/#our-approach"
   },
   {
     "title": "Services",
     "url": "/#services"
+  },
+  {
+    "title": "Portfolio",
+    "url": "/portfolio"
+  },
+  {
+    "title": "Working Method",
+    "url": "/#working-method"
+  },
+  {
+    "title": "Partnerships",
+    "url": "/#partnerships"
   },
   {
     "title": "Contact",

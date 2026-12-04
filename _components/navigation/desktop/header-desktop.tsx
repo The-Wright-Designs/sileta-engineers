@@ -1,5 +1,5 @@
 import Link from "next/link";
-import Logo from "@/_components/ui/logo";
+import Image from "next/image";
 import navData from "@/_data/nav-data.json";
 import classNames from "classnames";
 
@@ -9,22 +9,25 @@ interface DesktopHeaderProps {
 
 const HeaderDesktop = ({ cssClasses }: DesktopHeaderProps) => {
   return (
-    <div
-      className={classNames("flex items-end justify-between", cssClasses)}
-    >
-      <Link href="/" className="desktop:hover:opacity-90">
-        <Logo />
+    <div className={classNames("flex items-end justify-between", cssClasses)}>
+      <Link
+        href="/"
+        className="flex items-center gap-3 min-[1100px]:hover:opacity-90"
+      >
+        <Image
+          src="/logo/sileta-engineers-logo.png"
+          alt="Sileta Engineers logo"
+          width={142}
+          height={100}
+          className="h-[50px] w-auto"
+        />
+        <h1 className="text-[20px] text-teal">Sileta Engineers</h1>
       </Link>
-      <nav className="flex gap-3 items-center">
+      <nav className="flex gap-4 items-center">
         {navData.map((item) => (
           <Link
             key={item.title}
-            className={classNames(
-              "text-paragraph",
-              item.title === "Contact"
-                ? "px-1.5 py-1 bg-navy text-white border-4 border-navy font-normal rounded-sm desktop:hover:bg-white desktop:hover:text-navy"
-                : "font-extralight desktop:hover:text-navy",
-            )}
+            className="text-paragraph text-navy min-[1100px]:hover:text-teal"
             href={item.url}
           >
             {item.title}

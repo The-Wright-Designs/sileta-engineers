@@ -10,13 +10,13 @@
   --text-*: initial;
   --text-heading: 2.25rem;
   --text-heading--font-weight: 900;
-  --text-heading--line-height: 1;
+  --text-heading--line-height: 1.25;
   --text-subheading: 1.25rem;
   --text-subheading--font-weight: 400;
-  --text-subheading--line-height: 1;
+  --text-subheading--line-height: 1.25;
   --text-paragraph: 1rem;
   --text-paragraph--font-weight: 300;
-  --text-paragraph--line-height: 1;
+  --text-paragraph--line-height: 1.25;
 
   --breakpoint-*: initial;
   --breakpoint-phone: 425px;
@@ -138,6 +138,7 @@
 }
 
 @media (min-width: 1280px) {
+
   .swiper-button-next:hover,
   .swiper-button-prev:hover {
     @apply bg-navy/80;

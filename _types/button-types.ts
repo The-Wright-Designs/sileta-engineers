@@ -6,7 +6,7 @@ export interface ButtonProps {
   type?: "button" | "submit" | "reset";
   disabled?: boolean;
   ariaLabel?: string;
-  redButton?: boolean;
+  variant?: "white" | "teal" | "navy";
   target?: "_self" | "_blank";
   title?: string;
 }

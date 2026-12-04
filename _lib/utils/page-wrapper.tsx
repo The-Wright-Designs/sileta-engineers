@@ -10,7 +10,7 @@ const PageWrapper = ({ children, cssClasses }: PageWrapperProps) => {
     <div className="max-w-[1280px] mx-auto">
       <div
         className={classNames(
-          "px-5 tablet:px-10 min-[1360px]:px-0",
+          "px-8 tablet:px-10 min-[1360px]:px-0",
           cssClasses,
         )}
       >

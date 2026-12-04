@@ -1,7 +1,40 @@
 {
-  "heroSlider": [
-    "/images/hero-slide-1.svg",
-    "/images/hero-slide-2.svg",
-    "/images/hero-slide-3.svg"
-  ]
+  "homePage": {
+    "ourApproach": {
+      "cards": [
+        {
+          "title": "Thinking beyond engineering",
+          "text": "Experienced engineers who came together to challenge conventional approaches and deliver thoughtful solutions."
+        },
+        {
+          "title": "Move with purpose",
+          "text": "We apply our expertise where it can create meaningful progress, including rural communities and essential infrastructure."
+        },
+        {
+          "title": "Thinking beyond engineering",
+          "text": "Through technology, learning and strategic partnerships, we unlock value for the communities we serve and our partners."
+        }
+      ]
+    },
+    "services": {
+      "cards": [
+        {
+          "heading": "Mechanical engineering",
+          "paragraph": "Planning, design and technical coordination of building mechanical systems, including HVAC, refrigeration and cooling, ventilation and air distribution, and plantroom installations. We balance performance, energy efficiency, capital expenditure and long-term maintenance."
+        },
+        {
+          "heading": "Electrical engineering",
+          "paragraph": "Design and implementation of building electrical infrastructure, including load assessments, power distribution, lighting design, small-power installations, distribution boards, earthing and bonding, and electrical protection. Our focus is safety, reliability and regulatory compliance."
+        },
+        {
+          "heading": "Waste water treatment & critical assets",
+          "paragraph": "Waste water treatment plants and critical-asset management, including mechanical screens, compactors, screw conveyors, settling tanks, aerators, biological nutrient reactors, bio filters and pumps."
+        },
+        {
+          "heading": "Multidisciplinary Project Management",
+          "paragraph": "Effective coordination between mechanical and electrical services, building layouts, structural elements and other specialist disciplines. We identify technical interfaces and risks early and proactively resolve them before they affect delivery."
+        }
+      ]
+    }
+  }
 }

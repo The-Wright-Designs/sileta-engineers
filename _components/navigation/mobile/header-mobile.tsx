@@ -1,10 +1,10 @@
 "use client";
 
 import { useEffect, useState } from "react";
+import Image from "next/image";
 import Link from "next/link";
 import classNames from "classnames";
 
-import Logo from "@/_components/ui/logo";
 import navData from "@/_data/nav-data.json";
 import { Menu, X } from "lucide-react";
 
@@ -29,28 +29,35 @@ export function HeaderMobile({ cssClasses }: MobileHeaderProps) {
 
   return (
     <div className={classNames(cssClasses)}>
-      <div className="flex w-full items-center gap-10 justify-between">
-        <Link href="/">
-          <Logo />
+      <div className="flex w-full items-center justify-between">
+        <Link href="/" className="flex items-center gap-3">
+          <Image
+            src="/logo/sileta-engineers-logo.png"
+            alt="Sileta Engineers logo"
+            width={142}
+            height={100}
+            className="h-[38px] w-auto"
+          />
+          <h1 className="text-[20px] text-teal">Sileta Engineers</h1>
         </Link>
         <button
           onClick={() => setIsOpen(true)}
-          className="ease-in-out duration-300 -m-2 p-2 desktop:hover:cursor-pointer"
+          className="flex size-8 shrink-0 items-center justify-center rounded-sm bg-teal desktop:hover:cursor-pointer"
           aria-label="Open menu"
         >
-          <Menu size={28} color="#0B1528" />
+          <Menu size={20} color="#FFFFFF" />
         </button>
       </div>
 
       <div
         className={classNames(
-          "fixed inset-0 z-50 transform bg-navy/98 transition-transform duration-300 ease-in-out",
+          "fixed inset-0 z-50 h-dvh w-screen transform bg-navy/98 transition-transform duration-300 ease-in-out",
           {
             "translate-x-full": !isOpen,
-          }
+          },
         )}
       >
-        <div className="flex w-full py-8.5 items-center px-7 justify-end">
+        <div className="flex w-full py-5.5 items-center pl-7 pr-5.5 justify-end">
           <button
             onClick={() => setIsOpen(false)}
             aria-label="Close menu"
@@ -60,13 +67,13 @@ export function HeaderMobile({ cssClasses }: MobileHeaderProps) {
           </button>
         </div>
         <nav className="px-5">
-          <ul className="grid gap-4">
+          <ul className="grid gap-3.5">
             {navData.map(({ title, url }) => (
               <li key={title}>
                 <Link
                   href={url}
                   onClick={() => setIsOpen(false)}
-                  className="text-paragraph text-white font-extralight p-2 -m-2"
+                  className="text-paragraph text-[18px] text-white font-extralight p-2 -m-2"
                 >
                   {title}
                 </Link>

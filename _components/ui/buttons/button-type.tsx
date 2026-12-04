@@ -1,6 +1,7 @@
 "use client";
 
 import { useFormStatus } from "react-dom";
+import { ChevronRight } from "lucide-react";
 import { ButtonProps } from "@/_types/button-types";
 import { buttonStyles } from "@/_styles/button-styles";
 
@@ -10,7 +11,7 @@ const ButtonType = ({
   cssClasses,
   type = "submit",
   disabled = false,
-  redButton = false,
+  variant = "white",
   ariaLabel,
   title,
 }: ButtonProps) => {
@@ -21,7 +22,7 @@ const ButtonType = ({
       type={type}
       onClick={onClick}
       aria-label={ariaLabel}
-      className={buttonStyles(cssClasses, disabled, pending, redButton)}
+      className={buttonStyles(cssClasses, disabled, pending, variant)}
       disabled={disabled || pending}
       title={title}
     >
@@ -30,7 +31,15 @@ const ButtonType = ({
           <div className="spinner"></div>
         </div>
       ) : (
-        <>{children}</>
+        <>
+          {children}
+          <ChevronRight
+            size={26}
+            strokeWidth={1.75}
+            className="-mx-[10px] -my-[7px] ease-in-out duration-400 delay-100 desktop:group-hover:translate-x-[2px]"
+            color={variant === "white" ? "rgba(11, 21, 40, 0.85)" : "#ffffff"}
+          />
+        </>
       )}
     </button>
   );
