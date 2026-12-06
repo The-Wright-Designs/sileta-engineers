@@ -35,6 +35,26 @@
           "paragraph": "Effective coordination between mechanical and electrical services, building layouts, structural elements and other specialist disciplines. We identify technical interfaces and risks early and proactively resolve them before they affect delivery."
         }
       ]
+    },
+    "workingMethod": {
+      "items": [
+        {
+          "title": "Understand client requirements",
+          "content": "We begin by listening carefully to define the true scope, constraints and success criteria of every project."
+        },
+        {
+          "title": "Develop engineering solutions",
+          "content": "We translate requirements into practical, well-coordinated designs that balance performance, cost and long-term maintenance."
+        },
+        {
+          "title": "Manage implementation to full operation",
+          "content": "We coordinate contractors and disciplines on site, resolving issues early until the installation is commissioned and operating."
+        },
+        {
+          "title": "Review performance and ensure economic value",
+          "content": "We evaluate how the completed project performs against its goals to make sure it delivers lasting value."
+        }
+      ]
     }
   }
 }

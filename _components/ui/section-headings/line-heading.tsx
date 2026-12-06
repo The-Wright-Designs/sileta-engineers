@@ -14,7 +14,7 @@ export default function LineHeading({
   return (
     <div
       className={classNames(
-        "border-teal flex w-full flex-col gap-3 border-b-4 pb-3",
+        "border-teal flex w-full flex-col gap-3 border-b-4 pb-2",
         cssClasses,
       )}
     >
