@@ -29,8 +29,9 @@ const FooterComponent = () => {
               <Image
                 src="/logo/sileta-engineers-logo.png"
                 alt="Sileta Engineers logo"
-                width={53}
-                height={38}
+                width={142}
+                height={100}
+                className="h-[38px] w-auto"
               />
               <span className="text-[20px] font-black text-teal">
                 Sileta Engineers

@@ -32,7 +32,7 @@ export default function WhatWeValueComponent() {
             Contact
           </ButtonLink>
         </div>
-        <div className="relative -mx-8 aspect-[320/254] w-[calc(100%+64px)] min-[600px]:mx-0 min-[600px]:aspect-video min-[600px]:w-full min-[900px]:aspect-auto min-[900px]:flex-1 min-[900px]:self-stretch">
+        <div className="relative -mx-8 aspect-[4/3] w-[calc(100%+64px)] min-[600px]:mx-0 min-[600px]:aspect-video min-[600px]:w-full min-[900px]:aspect-auto min-[900px]:flex-1 min-[900px]:self-stretch">
           <Image
             src="/images/what-we-value.png"
             alt="Engineer in a hard hat and hi-vis vest holding plans on site"

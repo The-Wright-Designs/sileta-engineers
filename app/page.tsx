@@ -1,9 +1,10 @@
-import FeaturedProjectComponent from "@/_components/home-page/featured-project";
+import FeaturedProjectComponent from "@/_components/home-page/featured-project-component";
 import HeroComponent from "@/_components/home-page/hero-component";
 import OurApproachComponent from "@/_components/home-page/our-approach-component";
+import PartnershipsComponent from "@/_components/home-page/partnerships-component";
 import ServicesComponent from "@/_components/home-page/services-component";
-import WhatWeValueComponent from "@/_components/home-page/what-we-value";
-import WorkingMethodComponent from "@/_components/home-page/working-method";
+import WhatWeValueComponent from "@/_components/home-page/what-we-value-component";
+import WorkingMethodComponent from "@/_components/home-page/working-method-component";
 
 export default function HomePage() {
   return (
@@ -14,6 +15,7 @@ export default function HomePage() {
       <WorkingMethodComponent />
       <WhatWeValueComponent />
       <FeaturedProjectComponent />
+      <PartnershipsComponent />
     </div>
   );
 }

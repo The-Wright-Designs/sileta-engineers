@@ -84,6 +84,25 @@
         "CCTV & biometric access",
         "Standby power"
       ]
+    },
+    "partnerships": {
+      "cards": [
+        {
+          "icon": "handshake",
+          "title": "Collaborate",
+          "text": "We work openly with clients, partners and communities."
+        },
+        {
+          "icon": "lightbulb",
+          "title": "Create",
+          "text": "We turn complex needs into practical engineering responses."
+        },
+        {
+          "icon": "infinity",
+          "title": "Endure",
+          "text": "We focus on solutions designed to deliver lasting value."
+        }
+      ]
     }
   }
 }
