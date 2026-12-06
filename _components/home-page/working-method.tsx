@@ -8,7 +8,7 @@ export default function WorkingMethodComponent() {
   const { items } = generalData.homePage.workingMethod;
 
   return (
-    <PageWrapper cssClasses="pt-[60px] flex flex-col gap-10 min-[900px]:flex-row min-[900px]:pb-[60px]">
+    <PageWrapper cssClasses="pt-[60px] flex flex-col gap-10 min-[900px]:flex-row min-[600px]:pb-[60px]">
       <div className="flex flex-col gap-10 min-[900px]:flex-1 min-[900px]:order-2">
         <BlockHeading
           heading="Working Method"

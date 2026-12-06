@@ -55,6 +55,22 @@
           "content": "We evaluate how the completed project performs against its goals to make sure it delivers lasting value."
         }
       ]
+    },
+    "whatWeValue": {
+      "items": [
+        {
+          "title": "Engineering for practicality",
+          "text": "Solutions that work in the real world: constructible, maintainable and matched to the operational reality of the building or plant."
+        },
+        {
+          "title": "Clear communication",
+          "text": "Transparent dialogue with clients, contractors and stakeholders at every stage so decisions are informed and risks are managed early."
+        },
+        {
+          "title": "Simple, reliable solutions",
+          "text": "We favour clarity over complexity. Systems that perform reliably over decades deliver the greatest long-term value."
+        }
+      ]
     }
   }
 }
