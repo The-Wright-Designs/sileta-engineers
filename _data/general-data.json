@@ -71,6 +71,19 @@
           "text": "We favour clarity over complexity. Systems that perform reliably over decades deliver the greatest long-term value."
         }
       ]
+    },
+    "featuredProject": {
+      "title": "Embassy of Côte d'Ivoire",
+      "description": "A three-level building extension for the Embassy of Côte d'Ivoire. Sileta Engineers provided project management and mechanical and electrical engineering, and oversaw the complete multidisciplinary design.",
+      "pdfLink": "",
+      "keySystems": [
+        "Solar PV provision",
+        "Fire protection",
+        "Air-conditioning",
+        "Passenger lift",
+        "CCTV & biometric access",
+        "Standby power"
+      ]
     }
   }
 }

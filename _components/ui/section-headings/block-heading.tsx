@@ -14,7 +14,7 @@ export default function BlockHeading({
   return (
     <div
       className={classNames(
-        "bg-teal flex w-full flex-col gap-3 rounded-xs p-5",
+        "bg-teal flex w-full flex-col gap-3 rounded-xs p-5 pb-6",
         cssClasses,
       )}
     >
