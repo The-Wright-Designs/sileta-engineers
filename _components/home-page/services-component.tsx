@@ -2,8 +2,8 @@ import Image from "next/image";
 import generalData from "@/_data/general-data.json";
 import LineHeading from "@/_components/ui/section-headings/line-heading";
 import ButtonLink from "@/_components/ui/buttons/button-link";
-import ServicesCard from "@/_components/ui/sliders/services-card";
-import ServicesSlider from "@/_components/ui/sliders/services-slider";
+import ServicesCard from "@/_components/ui/sliders/services/services-card";
+import ServicesSlider from "@/_components/ui/sliders/services/services-slider";
 import PageWrapper from "@/_lib/utils/page-wrapper";
 
 export default function ServicesComponent() {

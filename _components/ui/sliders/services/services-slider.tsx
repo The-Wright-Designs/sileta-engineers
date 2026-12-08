@@ -6,7 +6,7 @@ import { Pagination } from "swiper/modules";
 import "swiper/css";
 import "swiper/css/pagination";
 
-import ServicesCard from "@/_components/ui/sliders/services-card";
+import ServicesCard from "@/_components/ui/sliders/services/services-card";
 
 interface ServicesItem {
   heading: string;

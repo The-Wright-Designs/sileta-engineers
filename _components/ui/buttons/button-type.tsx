@@ -1,6 +1,7 @@
 "use client";
 
 import { useFormStatus } from "react-dom";
+import classNames from "classnames";
 import { ChevronRight } from "lucide-react";
 import { ButtonProps } from "@/_types/button-types";
 import { buttonStyles } from "@/_styles/button-styles";
@@ -27,8 +28,12 @@ const ButtonType = ({
       title={title}
     >
       {pending && type === "submit" ? (
-        <div className="flex items-center justify-center">
-          <div className="spinner"></div>
+        <div className="flex items-center justify-center py-0.5">
+          <div
+            className={classNames("spinner", {
+              "spinner-white": variant !== "white",
+            })}
+          ></div>
         </div>
       ) : (
         <>

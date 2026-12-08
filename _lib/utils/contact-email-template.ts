@@ -30,7 +30,7 @@ export function contactEmailTemplate(data: EmailTemplateData): string {
       <body style="font-family: Arial, sans-serif; background-color: #f4f4f4; margin: 0; padding: 20px;">
         <table width="100%" cellpadding="0" cellspacing="0" style="max-width: 600px; margin: 0 auto; background: #ffffff; border-radius: 8px; overflow: hidden; box-shadow: 0 2px 8px rgba(0,0,0,0.1);">
           <tr>
-            <td style="background-color: #000000; padding: 24px 32px;">
+            <td style="background-color: #359494; padding: 24px 32px;">
               <h1 style="color: #ffffff; margin: 0; font-size: 20px;">New Contact Form Submission</h1>
             </td>
           </tr>
@@ -59,7 +59,7 @@ export function contactEmailTemplate(data: EmailTemplateData): string {
                 <tr>
                   <td style="padding-bottom: 16px;">
                     <strong style="display: block; font-size: 12px; text-transform: uppercase; color: #666; margin-bottom: 8px;">Message</strong>
-                    <div style="background: #f9f9f9; border-left: 4px solid #000; padding: 16px; font-size: 15px; color: #333; white-space: pre-wrap;">${message}</div>
+                    <div style="background: #f9f9f9; border-left: 4px solid #359494; padding: 16px; font-size: 15px; color: #333; white-space: pre-wrap;">${message}</div>
                   </td>
                 </tr>
               </table>

@@ -104,5 +104,60 @@
         }
       ]
     }
+  },
+  "portfolio": [
+    {
+      "category": "Chilled Water",
+      "client": "North West Department of Health",
+      "description": "Detailed design and overall management of mechanical and electrical engineering. Chilled water system complete with a pipe network to feed several hospital areas. The system was designed and installed to have redundancy and flexibility to be extended as and when required. Similarly, the electrical network had to be extended to allow additional capacity to support the new installation. A new mini sub and new switch room was also constructed.",
+      "image": "/images/portfolio/north-west-department-of-health-chilled-water.jpg"
+    },
+    {
+      "category": "Data Centres",
+      "client": "Paratus",
+      "description": "Air-conditioning and ventilation installations to support a telecommunications data centre locate in Centurion, Irene. The equipment involved CRAC units for the server room racks, fresh air supply to office area, ventilation in battery room, all designed with redundancy to support mission critical operations.",
+      "image": "/images/portfolio/paratus.jpg"
+    },
+    {
+      "category": "High Pressure Gas",
+      "client": "CSIR",
+      "description": "Over sight on all disciplines which included mechanical engineering, electrical engineering, fire engineering, and architecture to allow for the installation of advanced research equipment. This extended to include detailed engineering reviews of one of a kind state of the art equipment to place CSIR as leader in advanced manufacturing.",
+      "image": "/images/portfolio/csir.jpg"
+    },
+    {
+      "category": "Industrial Engineering",
+      "client": "Everite",
+      "description": "We delivered two new complete factory production lines at the factory in Kliprivier. We undertook the project as turnkey mechanical engineers. We did the design drawings, oversaw fabrication, clearance checks for all the moving components. Liaised with the electrical and electronic technicians to allow for retrofitting of automation drive motors.",
+      "image": "/images/portfolio/everite.png"
+    },
+    {
+      "category": "Waste Water Screen",
+      "client": "Jan Smut Wastewater Treatment Plant",
+      "description": "Oversaw the total refurbishment of inlet screen leading into the wastewater treatment plant. The refurbishment involved preparation of drawings for the new components, fabrication of the drive sprockets, chain components, laser cutting of several steel components, replacement of drive motors, assembly and testing at the workshop. Final rigging into position on site to full operation.",
+      "image": "/images/portfolio/jan-smut-wastewater-treatment-plant-waste-water-screen.jpg"
+    },
+    {
+      "category": "Fuel Handling",
+      "client": "South African Reserve Bank",
+      "description": "Mechanical engineers for the intervention to improve back up power supply to the main cash centres. This included upgrade to ventilation systems to support the new generators, advance air-conditioning systems to support the new UPS equipment, air-conditioning and ventilation inside battery rooms, and upgrade to diesel handling systems.",
+      "image": "/images/portfolio/south-african-reserve-bank.jpg"
+    },
+    {
+      "category": "Hospital Infrastructure",
+      "client": "North West Department of Health",
+      "description": "Detailed design and overall management of mechanical and electrical engineering. Chilled water system complete with a pipe network to feed several hospital areas. The system was designed and installed to have redundancy and flexibility to be extended as and when required. Similarly, the electrical network had to be extended to allow additional capacity to support the new installation. A new mini sub and new switch room was also constructed.",
+      "image": "/images/portfolio/north-west-department-of-health-hospital-infrastructure.jpg"
+    },
+    {
+      "category": "Wastewater Biofilter",
+      "client": "Jan Smut Wastewater Treatment Plant",
+      "description": "Reviewed fabrication drawings, monitored the fabrication process, co-ordinated all assembly work at the workshop and onsite, reviewed final biofilter operation to full client satisfaction.",
+      "image": "/images/portfolio/jan-smut-wastewater-treatment-plant-wastewater-biofilter.jpg"
+    }
+  ],
+  "contact": {
+    "email": "info@sileta.co.za",
+    "phone": "012 663 1328",
+    "address": "Plot 914 - Hangar 19A, Knopjeslaagte, Gauteng, 0035"
   }
 }

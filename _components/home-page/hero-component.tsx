@@ -7,7 +7,7 @@ export default function HeroComponent() {
       <div className="flex flex-col tablet:w-full tablet:flex-row tablet:items-stretch tablet:gap-10 desktop:items-center desktop:w-[1280px]">
         <div className="relative h-[380px] w-full tablet:h-auto tablet:flex-1 tablet:overflow-hidden tablet:rounded-[2px] desktop:h-[534px] desktop:w-[876px] desktop:flex-none">
           <Image
-            src="/images/hero.png"
+            src="/images/hero.jpg"
             alt="Building engineered by Sileta Engineers"
             fill
             sizes="(min-width: 1280px) 876px, 100vw"

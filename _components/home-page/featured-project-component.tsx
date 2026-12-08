@@ -16,7 +16,7 @@ export default function FeaturedProjectComponent() {
       />
       <div className="flex flex-col gap-5 min-[1000px]:contents">
         <Image
-          src="/images/featured-project.png"
+          src="/images/featured-project.jpg"
           alt={title}
           width={699}
           height={466}

@@ -6,6 +6,7 @@
   --color-navy: #0b1528;
   --color-teal: #359494;
   --color-white: #ffffff;
+  --color-red: #dc2626;
 
   --text-*: initial;
   --text-heading: 2.25rem;
@@ -94,12 +95,17 @@ details[open]::details-content {
   top: 0;
   left: 0;
   border: 3px solid transparent;
-  border-top-color: #000000;
+  border-top-color: #0b1528;
   animation: spin 1s linear infinite;
 }
 
 .spinner::after {
   animation-delay: 0.5s;
+}
+
+.spinner-white::before,
+.spinner-white::after {
+  border-top-color: #ffffff;
 }
 
 @keyframes spin {
@@ -115,8 +121,8 @@ details[open]::details-content {
 /* swiper styles */
 
 :root {
-  --swiper-pagination-color: #000000;
-  --swiper-pagination-bullet-inactive-color: #000000;
+  --swiper-pagination-color: #ffffff;
+  --swiper-pagination-bullet-inactive-color: #ffffff;
   --swiper-pagination-bullet-inactive-opacity: 0.5;
   --swiper-pagination-bullet-size: 8px;
   --swiper-pagination-bullet-horizontal-gap: 4px;
@@ -143,7 +149,7 @@ details[open]::details-content {
 .swiper-button-next:after,
 .swiper-button-prev:after {
   font-size: 20px !important;
-  color: #000000;
+  color: #0b1528;
   transition: color 0.2s ease;
 }
 
