@@ -14,7 +14,7 @@ export default function PartnershipsComponent() {
   const { cards } = generalData.homePage.partnerships;
 
   return (
-    <div className="bg-navy">
+    <div id="partnerships" className="bg-navy">
       <PageWrapper cssClasses="pt-[60px] flex flex-col gap-10 min-[600px]:pb-[60px] min-[900px]:grid min-[900px]:grid-cols-2 min-[900px]:grid-rows-[1fr_auto]">
         <div className="flex flex-col gap-10 min-[900px]:col-start-1 min-[900px]:row-span-2 min-[900px]:row-start-1">
           <LineHeading

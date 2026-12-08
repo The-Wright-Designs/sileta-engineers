@@ -1,9 +1,17 @@
+import type { Metadata } from "next";
 import generalData from "@/_data/general-data.json";
 import LineHeading from "@/_components/ui/section-headings/line-heading";
 import ButtonLink from "@/_components/ui/buttons/button-link";
 import PortfolioCard from "@/_components/ui/sliders/portfolio/portfolio-card";
 import PortfolioSlider from "@/_components/ui/sliders/portfolio/portfolio-slider";
 import PageWrapper from "@/_lib/utils/page-wrapper";
+
+export const metadata: Metadata = {
+  title: "Portfolio",
+  description:
+    "Selected Sileta Engineers projects including chilled water systems, data centres, hospital infrastructure, high pressure gas, fuel handling and waste water treatment for clients such as the CSIR, Paratus and the South African Reserve Bank.",
+  alternates: { canonical: "/portfolio" },
+};
 
 export default function PortfolioPage() {
   const { portfolio } = generalData;

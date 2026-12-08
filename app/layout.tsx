@@ -16,12 +16,18 @@ import "@/_styles/globals.css";
 
 export const metadata: Metadata = {
   metadataBase: new URL("https://www.sileta.co.za"),
-  title: "Sileta Engineers",
-  description: "Lorem ipsum dolor sit amet, consectetur adipiscing elit.",
+  title: {
+    default: "Sileta Engineers | Mechanical & Electrical Engineering",
+    template: "%s | Sileta Engineers",
+  },
+  description:
+    "Sileta Engineers is a South African engineering consultancy providing mechanical and electrical engineering, waste water treatment and critical assets, and multidisciplinary project management.",
   keywords:
-    "Sileta Engineers, Sileta Engineers South Africa, engineers South Africa, engineering services, engineering consultants, engineering company South Africa, engineering solutions, professional engineers, engineering projects, engineering design, engineering consultancy, sileta.co.za",
+    "Sileta Engineers, mechanical engineering, electrical engineering, HVAC, air-conditioning, waste water treatment, critical assets, multidisciplinary project management, engineering consultants South Africa, Gauteng, sileta.co.za",
   openGraph: {
-    description: "Lorem ipsum dolor sit amet, consectetur adipiscing elit.",
+    title: "Sileta Engineers | Mechanical & Electrical Engineering",
+    description:
+      "Mechanical and electrical engineering, waste water treatment and multidisciplinary project management from experienced South African engineers.",
     type: "website",
     locale: "en_ZA",
     siteName: "Sileta Engineers",

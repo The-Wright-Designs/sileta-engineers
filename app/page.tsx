@@ -1,3 +1,5 @@
+import type { Metadata } from "next";
+
 import ContactComponent from "@/_components/home-page/contact-component";
 import FeaturedProjectComponent from "@/_components/home-page/featured-project-component";
 import HeroComponent from "@/_components/home-page/hero-component";
@@ -7,13 +9,26 @@ import ServicesComponent from "@/_components/home-page/services-component";
 import WhatWeValueComponent from "@/_components/home-page/what-we-value-component";
 import WorkingMethodComponent from "@/_components/home-page/working-method-component";
 
+export const metadata: Metadata = {
+  title: {
+    absolute: "Sileta Engineers | Mechanical & Electrical Engineering",
+  },
+  description:
+    "Experienced engineers delivering mechanical and electrical engineering, waste water treatment and multidisciplinary project management for buildings, infrastructure and communities across South Africa.",
+  alternates: { canonical: "/" },
+};
+
 export default function HomePage() {
   return (
     <div>
       <HeroComponent />
-      <OurApproachComponent />
+      <div id="our-approach">
+        <OurApproachComponent />
+      </div>
       <ServicesComponent />
-      <WorkingMethodComponent />
+      <div id="working-method">
+        <WorkingMethodComponent />
+      </div>
       <WhatWeValueComponent />
       <FeaturedProjectComponent />
       <PartnershipsComponent />
