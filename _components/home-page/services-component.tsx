@@ -10,7 +10,7 @@ export default function ServicesComponent() {
   const { cards } = generalData.homePage.services;
 
   return (
-    <div id="services" className="bg-navy">
+    <div id="services" className="bg-navy scroll-mt-15 desktop:scroll-mt-23">
       <PageWrapper cssClasses="py-15 flex flex-col gap-10 desktop:flex-row">
         <div className="contents desktop:flex desktop:flex-1 desktop:flex-col desktop:gap-10">
           <LineHeading

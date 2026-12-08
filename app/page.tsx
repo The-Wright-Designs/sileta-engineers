@@ -22,11 +22,11 @@ export default function HomePage() {
   return (
     <div>
       <HeroComponent />
-      <div id="our-approach">
+      <div id="our-approach" className="scroll-mt-15 desktop:scroll-mt-23">
         <OurApproachComponent />
       </div>
       <ServicesComponent />
-      <div id="working-method">
+      <div id="working-method" className="scroll-mt-15 desktop:scroll-mt-23">
         <WorkingMethodComponent />
       </div>
       <WhatWeValueComponent />

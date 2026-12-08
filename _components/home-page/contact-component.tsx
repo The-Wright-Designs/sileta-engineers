@@ -6,7 +6,7 @@ import PageWrapper from "@/_lib/utils/page-wrapper";
 
 export default function ContactComponent() {
   return (
-    <div id="contact">
+    <div id="contact" className="scroll-mt-15 desktop:scroll-mt-23">
       <PageWrapper cssClasses="py-[60px] min-[900px]:grid min-[900px]:grid-cols-2 min-[900px]:gap-10">
         <div className="flex flex-col gap-10">
           <BlockHeading

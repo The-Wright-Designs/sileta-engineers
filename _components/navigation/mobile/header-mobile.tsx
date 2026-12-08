@@ -51,7 +51,7 @@ export function HeaderMobile({ cssClasses }: MobileHeaderProps) {
 
       <div
         className={classNames(
-          "fixed inset-0 z-50 h-dvh w-screen transform bg-navy/98 transition-transform duration-300 ease-in-out",
+          "fixed inset-0 z-50 h-dvh w-screen transform bg-navy/96 transition-transform duration-300 ease-in-out",
           {
             "translate-x-full": !isOpen,
           },
