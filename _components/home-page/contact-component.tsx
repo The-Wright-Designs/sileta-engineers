@@ -17,10 +17,10 @@ export default function ContactComponent() {
           <ContactFormComponent />
         </div>
         <div className="hidden min-[900px]:flex min-[900px]:flex-col min-[900px]:gap-10">
-          {[1, 2].map((image) => (
+          {["contact-1", "contact-2"].map((image) => (
             <div key={image} className="relative flex-1">
               <Image
-                src="/images/hero.jpg"
+                src={`/images/${image}.jpg`}
                 alt=""
                 fill
                 sizes="50vw"

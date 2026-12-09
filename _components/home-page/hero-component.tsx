@@ -41,7 +41,7 @@ export default function HeroComponent() {
           </div>
           <ButtonLink
             variant="white"
-            href="/services"
+            href="/#services"
             cssClasses="w-full min-[600px]:w-auto"
           >
             Services
