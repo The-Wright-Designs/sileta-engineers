@@ -10,14 +10,14 @@ export default function ServicesComponent() {
   const { cards } = generalData.homePage.services;
 
   return (
-    <div id="services" className="bg-navy scroll-mt-15 desktop:scroll-mt-23">
+    <div id="services" className="overflow-x-clip bg-navy scroll-mt-15 desktop:scroll-mt-23">
       <PageWrapper cssClasses="py-15 flex flex-col gap-10 desktop:flex-row">
         <div className="contents desktop:flex desktop:flex-1 desktop:flex-col desktop:gap-10">
           <LineHeading
             heading="Services"
             cssClasses="order-1 desktop:order-none"
           />
-          <div className="order-3 flex flex-col gap-10 desktop:order-none">
+          <div className="order-3 flex min-w-0 flex-col gap-10 desktop:order-none">
             <div className="flex flex-col gap-5">
               <h3 className="text-[24px] font-normal text-white">
                 Engineering capabilities
@@ -27,7 +27,7 @@ export default function ServicesComponent() {
                 and coordination through to delivery.
               </p>
             </div>
-            <div className="-mx-8 tablet:-mx-10 desktop:hidden">
+            <div className="-mx-8 overflow-hidden tablet:-mx-10 desktop:hidden">
               <ServicesSlider data={cards} />
             </div>
             <div className="hidden grid-cols-2 gap-8 desktop:grid">

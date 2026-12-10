@@ -27,6 +27,7 @@
 
 @layer components {
   html {
+    overflow-x: clip;
     scroll-behavior: smooth;
   }
 
