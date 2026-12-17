@@ -20,22 +20,22 @@ export default function HeroComponent() {
           <div className="flex w-full flex-col gap-5">
             <div className="border-teal border-b-4 pb-3">
               <h2 className="text-white uppercase">
-                Building Engineering Services
+                Integrated Engineering Services
               </h2>
             </div>
             <h3 className="text-white">
-              Integrated mechanical and electrical engineering solutions
+              Unlock value from mechanical and electrical engineering synergies
             </h3>
             <p className="text-white">Design / Coordination / Delivery</p>
           </div>
           <div className="bg-teal w-full rounded-[2px] p-5">
             <p className="text-white">
               With over 15 years of experience in mechanical and electrical
-              engineering, Sileta Engineers delivers building services that are
+              engineering, Sileta Engineers delivers integrated services that are
               safe, functional and energy-efficient. We combine practical
               engineering knowledge with a solutions-driven approach, supporting
               every stage of a project from planning and design through to
-              commissioning, so your building performs as intended for years to
+              commissioning, so that our solutions perform as intended for years to
               come.
             </p>
           </div>
